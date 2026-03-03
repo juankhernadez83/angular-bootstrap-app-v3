@@ -1,0 +1,26 @@
+<!-- app.component.html — Req #3 original: <router-outlet> como enrutador raíz -->
+<app-header></app-header>
+
+<nav class="navbar navbar-expand navbar-dark py-2 mb-0" style="background:#0f3460;">
+  <div class="container">
+    <ul class="navbar-nav gap-2">
+      <li class="nav-item">
+        <a class="nav-link px-3 py-1 rounded" routerLink="/tareas" routerLinkActive="active" style="font-size:.9rem;">
+          📋 Tareas
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link px-3 py-1 rounded" routerLink="/votos" routerLinkActive="active" style="font-size:.9rem;">
+          🗳️ Votaciones
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Req #3 original: router-outlet renderiza el componente de la ruta activa -->
+<router-outlet></router-outlet>
+
+<footer class="text-center py-3 mt-4 border-top border-secondary" style="color:rgba(255,255,255,.3);font-size:.8rem;">
+  Angular 17 · Bootstrap 5.3 · NgRx 17 · Dexie 3 · Express 4
+</footer>
